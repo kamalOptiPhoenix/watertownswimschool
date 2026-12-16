@@ -1,0 +1,12 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+  workerd: true
+
+# Security: force patched versions of vulnerable transitive dependencies (pnpm audit).
+# Remove each entry once Payload/Next ship the fixed version themselves.
+overrides:
+  dompurify: '>=3.5.0'
+  happy-dom: '>=21.0.4'
+  esbuild: '>=0.25.0'
